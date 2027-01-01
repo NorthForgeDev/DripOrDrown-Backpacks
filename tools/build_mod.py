@@ -68,7 +68,7 @@ if __name__=="__main__":
             b=OUT+"bundles/"+key; fresh=quick and os.path.exists(b) and os.path.getmtime(b)>max(os.path.getmtime(f) for _,f in textures(g,col))
             if not fresh: bundle(W+path,key,textures(g,col),OUT+"bundles/"+key)
             man.append({"key":key,"dependencyKeys":MAN[path]["Dependencies"]+[path]})
-            gear.append({"Id":i,"Original":c,"Cut":x["cut"],"Label":label,"Bundle":key}); print(i,LOC[c+" Name"].replace(x["cut"],f" ({label})"),"|",os.path.getsize(OUT+"bundles/"+key)//1024,"KB")
+            gear.append({"Id":i,"Original":c,"Cut":x["cut"].strip(),"Put":f"({label})","Label":label,"Bundle":key}); print(i,LOC[c+" Name"].replace(x["cut"],f" ({label})"),"|",os.path.getsize(OUT+"bundles/"+key)//1024,"KB")
     json.dump(gear,open(OUT+"db/gear.json","w",encoding="utf8"),indent=2)      # the server part makes the items from this list
     assert len(man)==len(gear) and all(os.path.exists(OUT+"bundles/"+m["key"]) for m in man)
     json.dump({"manifest":man},open(OUT+"bundles.json","w",encoding="utf8"),indent=2)

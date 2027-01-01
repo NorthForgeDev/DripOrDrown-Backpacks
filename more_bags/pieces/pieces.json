@@ -1,0 +1,395 @@
+{
+ "lbt2670": {
+  "clone": "5e4abc6786f77406812bd572",
+  "name": "LBT-2670 Slim Field Med Pack (Black)",
+  "bundle": "assets/content/items/equipment/backpack_medpack/bp_medpack.bundle",
+  "has": [
+   "black"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "bp_medpack_d"
+  ],
+  "cut": "(Black)",
+  "put": "({})"
+ },
+ "terminator": {
+  "clone": "5f5e46b96bdad616ad46d613",
+  "name": "Eberlestock F4 Terminator load bearing backpack (Tiger Stripe)",
+  "bundle": "assets/content/items/equipment/backpack_f4terminator/item_equipment_backpack_f4terminator.bundle",
+  "has": [],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "backpack_f4terminator_d"
+  ],
+  "cut": "(Tiger Stripe)",
+  "put": "({})"
+ },
+ "paratus": {
+  "clone": "5c0e805e86f774683f3dd637",
+  "name": "3V Gear Paratus 3-Day Operator's Tactical backpack (Foliage Grey)",
+  "bundle": "assets/content/items/equipment/backpack_paratus_3_day/item_equipment_backpack_paratus_3_day.bundle",
+  "has": [],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "Backpack Paratus 3 Day_diff"
+  ],
+  "cut": "(Foliage Grey)",
+  "put": "({})"
+ },
+ "gunslinger": {
+  "clone": "6034d2d697633951dc245ea6",
+  "name": "Eberlestock G2 Gunslinger II backpack (Dry Earth)",
+  "bundle": "assets/content/items/equipment/backpack_g2_gunslinger/item_equipment_backpack_g2_gunslinger.bundle",
+  "has": [],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "G2_Gunslinger_d"
+  ],
+  "cut": "(Dry Earth)",
+  "put": "({})"
+ },
+ "oakley": {
+  "clone": "5d5d940f86f7742797262046",
+  "name": "Oakley Mechanism heavy duty backpack (Black)",
+  "bundle": "assets/content/items/equipment/backpack_mech/item_equipment_backpack_mech.bundle",
+  "has": [
+   "black"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "BP_Oakley_Mechanism_d"
+  ],
+  "cut": "(Black)",
+  "put": "({})"
+ },
+ "switchblade": {
+  "clone": "5f5e467b0bc58666c37e7821",
+  "name": "Eberlestock F5 Switchblade backpack (Dry Earth)",
+  "bundle": "assets/content/items/equipment/backpack_f5switchblade/item_equipment_backpack_f5switchblade.bundle",
+  "has": [],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "backpack_f5switchblade_d"
+  ],
+  "cut": "(Dry Earth)",
+  "put": "({})"
+ },
+ "drawbridge": {
+  "clone": "60a272cc93ef783291411d8e",
+  "name": "Hazard 4 Drawbridge backpack (Coyote Tan)",
+  "bundle": "assets/content/items/equipment/backpack_drawbridge/item_equipment_backpack_drawbridge.bundle",
+  "has": [
+   "coyote"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "Backpack_Drawbridge_LP_d"
+  ],
+  "cut": "(Coyote Tan)",
+  "put": "({})"
+ },
+ "rkpt25": {
+  "clone": "656ddcf0f02d7bcea90bf395",
+  "name": "Tehinkom RK-PT-25 patrol backpack (EMR)",
+  "bundle": "assets/content/items/equipment/backpack_tehinkom_patrol/item_equipment_backpack_tehinkom_patrol.bundle",
+  "has": [
+   "emr"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "backpack_tehinkom_patrol_d"
+  ],
+  "cut": "(EMR)",
+  "put": "({})"
+ },
+ "takedown": {
+  "clone": "6034d103ca006d2dca39b3f0",
+  "name": "Hazard 4 Takedown sling backpack (Black)",
+  "bundle": "assets/content/items/equipment/backpack_takedown_sling/item_equipment_backpack_takedown_sling.bundle",
+  "has": [
+   "black",
+   "multicam"
+  ],
+  "make": [
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "Takedown_sling_d"
+  ],
+  "cut": "(Black)",
+  "put": "({})"
+ },
+ "lbt8005": {
+  "clone": "5e9dcf5986f7746c417435b3",
+  "name": "LBT-8005A Day Pack backpack (MultiCam Black)",
+  "bundle": "assets/content/items/equipment/backpack_daypack/item_equipment_backpack_daypack.bundle",
+  "has": [
+   "multicam_black"
+  ],
+  "make": [
+   "multicam",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_backpack_daypack_d"
+  ],
+  "cut": "(MultiCam Black)",
+  "put": "({})"
+ },
+ "pillbox": {
+  "clone": "60a2828e8689911a226117f9",
+  "name": "Hazard 4 Pillbox backpack (Black)",
+  "bundle": "assets/content/items/equipment/backpack_pillbox/item_equipment_backpack_pillbox.bundle",
+  "has": [
+   "black"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "Backpac_Pillbox_d"
+  ],
+  "cut": "(Black)",
+  "put": "({})"
+ },
+ "flyye": {
+  "clone": "544a5cde4bdc2d39388b456b",
+  "name": "Flyye MBSS backpack (UCP)",
+  "bundle": "assets/content/items/equipment/backpack_baselard/item_equipment_backpack_baselard.bundle",
+  "has": [],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "backpack_d"
+  ],
+  "cut": "(UCP)",
+  "put": "({})"
+ },
+ "terraframe": {
+  "clone": "674da107c512807d1a0e7436",
+  "name": "Mystery Ranch Terraframe backpack (Olive Drab)",
+  "bundle": "assets/content/items/equipment/backpack_mystery_ranch_terraframe/item_equipment_backpack_mystery_ranch_terraframe.bundle",
+  "has": [
+   "olive_drab"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_backpack_mr_terraframe_d"
+  ],
+  "cut": "(Olive Drab)",
+  "put": "({})"
+ },
+ "loadsling": {
+  "clone": "68947ad3e4bf255d1b0ca75c",
+  "name": "Mystery Ranch NICE Frame Load Sling",
+  "bundle": "assets/content/items/equipment/backpack_bd_mystery_ranch_nice_load_sling/item_equipment_backpack_bd_mystery_ranch_nice_load.bundle",
+  "has": [],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_backpack_bd_mystery_ranch_nice_load_d"
+  ],
+  "cut": "",
+  "put": "({})"
+ },
+ "nicecomm": {
+  "clone": "628bc7fb408e2b2e9c0801b1",
+  "name": "Mystery Ranch NICE COMM 3 BVS frame system (Coyote)",
+  "bundle": "assets/content/items/equipment/backpack_boss_birdeye/backpack_boss_birdeye.bundle",
+  "has": [
+   "coyote"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "Backpack_Mystery_Ranch_boss3_d"
+  ],
+  "cut": "(Coyote)",
+  "put": "({})"
+ },
+ "scavbag": {
+  "clone": "56e335e4d2720b6c058b456d",
+  "name": "Scav backpack",
+  "bundle": "assets/content/items/equipment/backpack_baselardwild/item_equipment_backpack_baselardwild.bundle",
+  "has": [],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "baselard_backpack_d"
+  ],
+  "cut": "",
+  "put": "({})"
+ }
+}

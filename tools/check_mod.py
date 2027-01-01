@@ -5,7 +5,9 @@ import build_mod as M
 B={m["key"]:m for m in json.load(open(M.OUT+"bundles.json",encoding="utf8"))["manifest"]}; cabs=set(); total=0; orig={}
 ser=lambda e:next((n,f) for n,f in e.file.files.items() if not n.endswith("resS"))
 for f in sorted(glob.glob(M.OUT+"bundles/**/*.bundle",recursive=True)):
-    key=os.path.relpath(f,M.OUT+"bundles").replace("\\","/"); g=os.path.basename(os.path.dirname(f)); col=os.path.basename(f)[len(g)+1:-7]; path=M.ITEMS[M.GEAR[g]["clone"]]["_props"]["Prefab"]["path"]; total+=os.path.getsize(f)
+    key=os.path.relpath(f,M.OUT+"bundles").replace("\\","/"); g=os.path.basename(os.path.dirname(f))
+    if g not in M.GEAR: continue      # more_bags
+    col=os.path.basename(f)[len(g)+1:-7]; path=M.ITEMS[M.GEAR[g]["clone"]]["_props"]["Prefab"]["path"]; total+=os.path.getsize(f)
     if g not in orig:
         e=UnityPy.load(M.W+path); orig={g:(ser(e)[0],[x.path for x in ser(e)[1].externals],{o.path_id:(o.type.name,o.read_typetree()) for o in e.objects})}
     cab,ex,A=orig[g]; b=UnityPy.load(f); n,s=ser(b); assert n not in cabs; cabs.add(n); O={o.path_id:o for o in b.objects}; x2=[x.path for x in s.externals]
@@ -20,4 +22,4 @@ for f in sorted(glob.glob(M.OUT+"bundles/**/*.bundle",recursive=True)):
             src=Image.open(M.textures(g,col)[names.index(a["m_Name"])][1]).convert("RGBA"); df=np.abs(np.array(o.read().image).astype(int)-np.array(src).astype(int)); tex.append("color %.2f shine %.2f"%(df[...,:3].mean(),df[...,3].mean())); continue
         diff=[k for k in a if a[k]!=d[k]]; assert not diff or (t=="AssetBundle" and set(diff)<={"m_Name","m_AssetBundleName","m_Container","m_Dependencies"}),(t,diff)
     assert pointed==gone,(gone-pointed); print(key,len(O),"kept,",len(gone),"from the game, error",tex,os.path.getsize(f)//1024,"KB")
-assert len(cabs)==len(B); print("ALL OK",len(cabs),"bundles, total %.2f GB"%(total/1e9))
+assert len(cabs)==sum(k.split("/")[1] in M.GEAR for k in B); print("ALL OK",len(cabs),"bundles, total %.2f GB"%(total/1e9))
